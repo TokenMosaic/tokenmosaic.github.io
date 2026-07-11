@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">TokenMosaic task mosaic</title>
+  <desc id="desc">Distributed task tiles becoming verified work through a central protocol layer.</desc>
+  <rect width="720" height="620" fill="#f8fafc"/>
+  <g transform="translate(66 62)">
+    <rect x="0" y="0" width="588" height="496" rx="18" fill="#ffffff" stroke="#d9e0e8" stroke-width="2"/>
+    <g opacity="0.9">
+      <rect x="34" y="38" width="82" height="82" fill="#0f8b8d"/>
+      <rect x="124" y="38" width="82" height="82" fill="#f6f2e8" stroke="#d9e0e8"/>
+      <rect x="214" y="38" width="82" height="82" fill="#3157a4"/>
+      <rect x="304" y="38" width="82" height="82" fill="#ffffff" stroke="#d9e0e8"/>
+      <rect x="394" y="38" width="82" height="82" fill="#dd6b4d"/>
+      <rect x="34" y="128" width="82" height="82" fill="#ffffff" stroke="#d9e0e8"/>
+      <rect x="124" y="128" width="82" height="82" fill="#d89d22"/>
+      <rect x="214" y="128" width="82" height="82" fill="#ffffff" stroke="#d9e0e8"/>
+      <rect x="304" y="128" width="82" height="82" fill="#8ac6a8"/>
+      <rect x="394" y="128" width="82" height="82" fill="#ffffff" stroke="#d9e0e8"/>
+      <rect x="34" y="218" width="82" height="82" fill="#3157a4"/>
+      <rect x="124" y="218" width="82" height="82" fill="#ffffff" stroke="#d9e0e8"/>
+      <rect x="214" y="218" width="82" height="82" fill="#0f8b8d"/>
+      <rect x="304" y="218" width="82" height="82" fill="#f6f2e8" stroke="#d9e0e8"/>
+      <rect x="394" y="218" width="82" height="82" fill="#d89d22"/>
+    </g>
+    <g transform="translate(82 342)">
+      <rect x="0" y="0" width="424" height="92" rx="12" fill="#18202a"/>
+      <text x="32" y="38" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">TokenMosaic Protocol</text>
+      <text x="32" y="66" font-family="Inter, Arial, sans-serif" font-size="14" fill="#b9c6d3">verify - merge - replay - settle</text>
+      <circle cx="342" cy="46" r="22" fill="#8ac6a8"/>
+      <path d="M331 46l8 8 17-20" fill="none" stroke="#18202a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g fill="none" stroke="#18202a" stroke-width="3" stroke-linecap="round" opacity="0.42">
+      <path d="M75 302v40"/>
+      <path d="M165 212v130"/>
+      <path d="M255 302v40"/>
+      <path d="M345 212v130"/>
+      <path d="M435 302v40"/>
+    </g>
+  </g>
+</svg>

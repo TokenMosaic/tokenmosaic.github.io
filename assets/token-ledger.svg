@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-labelledby="title desc">
+  <title id="title">Token settlement ledger</title>
+  <desc id="desc">Contributors receive rewards after verification, while invalid work is rejected or penalized.</desc>
+  <rect width="680" height="440" fill="#ffffff"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="52" y="58" width="170" height="92" rx="8" fill="#eef6f3" stroke="#d9e0e8"/>
+    <text x="82" y="96" font-size="18" font-weight="700" fill="#18202a">Contributor</text>
+    <text x="82" y="122" font-size="13" fill="#5c6774">compute + metadata</text>
+    <rect x="458" y="58" width="170" height="92" rx="8" fill="#fff7eb" stroke="#d9e0e8"/>
+    <text x="488" y="96" font-size="18" font-weight="700" fill="#18202a">Verifier</text>
+    <text x="488" y="122" font-size="13" fill="#5c6774">checker + quorum</text>
+    <rect x="196" y="228" width="288" height="112" rx="8" fill="#18202a"/>
+    <text x="238" y="272" font-size="20" font-weight="800" fill="#ffffff">Contribution Ledger</text>
+    <text x="238" y="302" font-size="13" fill="#b9c6d3">commitments - artifacts - outcomes</text>
+    <circle cx="144" cy="326" r="36" fill="#8ac6a8"/>
+    <text x="126" y="333" font-size="20" font-weight="800" fill="#18202a">+R</text>
+    <circle cx="542" cy="326" r="36" fill="#dd6b4d"/>
+    <text x="525" y="333" font-size="20" font-weight="800" fill="#ffffff">-P</text>
+    <path d="M222 104 C286 92 374 92 458 104" fill="none" stroke="#5c6774" stroke-width="3"/>
+    <path d="M543 150 C533 202 498 238 484 262" fill="none" stroke="#5c6774" stroke-width="3"/>
+    <path d="M137 150 C151 210 183 248 196 282" fill="none" stroke="#5c6774" stroke-width="3"/>
+    <path d="M196 320 C178 322 166 323 144 326" fill="none" stroke="#0f8b8d" stroke-width="3"/>
+    <path d="M484 320 C504 322 520 324 542 326" fill="none" stroke="#dd6b4d" stroke-width="3"/>
+    <g fill="#5c6774">
+      <path d="M454 98l16 8-16 8z"/>
+      <path d="M489 257l-5 17-12-13z"/>
+      <path d="M191 276l6 17-17-6z"/>
+    </g>
+  </g>
+</svg>

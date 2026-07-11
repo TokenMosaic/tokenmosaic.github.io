@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-labelledby="title desc">
+  <title id="title">Recursive task DAG</title>
+  <desc id="desc">A root task decomposes into verified subtasks and recombines into a final result.</desc>
+  <rect width="680" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="arrowDag" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="250" y="28" width="180" height="58" rx="8" fill="#18202a"/>
+    <text x="292" y="64" font-size="18" font-weight="700" fill="#ffffff">Root Task</text>
+    <g stroke="#6b7280" stroke-width="2.4" fill="none" marker-end="url(#arrowDag)">
+      <path d="M306 86L160 150"/>
+      <path d="M340 86v60"/>
+      <path d="M374 86l146 64"/>
+      <path d="M160 208l-52 62"/>
+      <path d="M160 208l54 62"/>
+      <path d="M340 208l-54 62"/>
+      <path d="M340 208l54 62"/>
+      <path d="M520 208l-54 62"/>
+      <path d="M520 208l54 62"/>
+      <path d="M108 328l184 52"/>
+      <path d="M214 328l86 52"/>
+      <path d="M286 328l38 52"/>
+      <path d="M394 328l-38 52"/>
+      <path d="M466 328l-86 52"/>
+      <path d="M574 328l-184 52"/>
+    </g>
+    <g>
+      <rect x="94" y="150" width="132" height="58" rx="8" fill="#eef6f3" stroke="#d9e0e8"/>
+      <text x="123" y="185" font-size="15" font-weight="700" fill="#18202a">Subtask A</text>
+      <rect x="274" y="150" width="132" height="58" rx="8" fill="#eef2fa" stroke="#d9e0e8"/>
+      <text x="303" y="185" font-size="15" font-weight="700" fill="#18202a">Subtask B</text>
+      <rect x="454" y="150" width="132" height="58" rx="8" fill="#fff7eb" stroke="#d9e0e8"/>
+      <text x="483" y="185" font-size="15" font-weight="700" fill="#18202a">Subtask C</text>
+    </g>
+    <g>
+      <rect x="56" y="270" width="104" height="58" rx="8" fill="#0f8b8d"/>
+      <text x="84" y="305" font-size="14" font-weight="700" fill="#ffffff">unit A1</text>
+      <rect x="168" y="270" width="104" height="58" rx="8" fill="#8ac6a8"/>
+      <text x="196" y="305" font-size="14" font-weight="700" fill="#18202a">unit A2</text>
+      <rect x="280" y="270" width="104" height="58" rx="8" fill="#3157a4"/>
+      <text x="308" y="305" font-size="14" font-weight="700" fill="#ffffff">unit B1</text>
+      <rect x="392" y="270" width="104" height="58" rx="8" fill="#d89d22"/>
+      <text x="420" y="305" font-size="14" font-weight="700" fill="#18202a">unit C1</text>
+      <rect x="504" y="270" width="104" height="58" rx="8" fill="#dd6b4d"/>
+      <text x="532" y="305" font-size="14" font-weight="700" fill="#ffffff">unit C2</text>
+    </g>
+    <rect x="248" y="380" width="184" height="42" rx="8" fill="#f6f2e8" stroke="#d9e0e8"/>
+    <text x="280" y="406" font-size="15" font-weight="800" fill="#18202a">Verified Merge</text>
+  </g>
+</svg>

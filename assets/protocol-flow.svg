@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 420" role="img" aria-labelledby="title desc">
+  <title id="title">TokenMosaic protocol flow</title>
+  <desc id="desc">A task owner sends work to a master node, task graph, clients, verifiers, and a ledger for settlement.</desc>
+  <rect width="1160" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#5c6774"/>
+    </marker>
+  </defs>
+  <g font-family="Inter, Arial, sans-serif">
+    <g transform="translate(44 72)">
+      <rect width="150" height="88" rx="8" fill="#f6f2e8" stroke="#d9e0e8"/>
+      <text x="22" y="37" font-size="18" font-weight="700" fill="#18202a">Task Owner</text>
+      <text x="22" y="63" font-size="13" fill="#5c6774">goal + budget</text>
+    </g>
+    <g transform="translate(246 72)">
+      <rect width="150" height="88" rx="8" fill="#eef6f3" stroke="#d9e0e8"/>
+      <text x="22" y="37" font-size="18" font-weight="700" fill="#18202a">Master Node</text>
+      <text x="22" y="63" font-size="13" fill="#5c6774">schedule + route</text>
+    </g>
+    <g transform="translate(448 52)">
+      <rect width="166" height="128" rx="8" fill="#eef2fa" stroke="#d9e0e8"/>
+      <text x="22" y="34" font-size="18" font-weight="700" fill="#18202a">Task Graph</text>
+      <circle cx="54" cy="70" r="11" fill="#3157a4"/>
+      <circle cx="104" cy="70" r="11" fill="#0f8b8d"/>
+      <circle cx="78" cy="103" r="11" fill="#d89d22"/>
+      <circle cx="130" cy="103" r="11" fill="#dd6b4d"/>
+      <path d="M62 76l13 19M97 78l-14 17M110 78l15 17" stroke="#5c6774" stroke-width="2" fill="none"/>
+    </g>
+    <g transform="translate(672 72)">
+      <rect width="150" height="88" rx="8" fill="#fff7eb" stroke="#d9e0e8"/>
+      <text x="22" y="37" font-size="18" font-weight="700" fill="#18202a">Clients</text>
+      <text x="22" y="63" font-size="13" fill="#5c6774">execute units</text>
+    </g>
+    <g transform="translate(874 72)">
+      <rect width="150" height="88" rx="8" fill="#fff2ee" stroke="#d9e0e8"/>
+      <text x="22" y="37" font-size="18" font-weight="700" fill="#18202a">Verifiers</text>
+      <text x="22" y="63" font-size="13" fill="#5c6774">accept or requeue</text>
+    </g>
+    <g transform="translate(246 260)">
+      <rect width="778" height="80" rx="8" fill="#18202a"/>
+      <text x="28" y="35" font-size="18" font-weight="700" fill="#ffffff">Smart Contract / Ledger</text>
+      <text x="28" y="58" font-size="13" fill="#b9c6d3">assignments - commitments - artifacts - verification events - rewards - penalties</text>
+    </g>
+    <g stroke="#5c6774" stroke-width="2.6" fill="none" marker-end="url(#arrow)">
+      <path d="M194 116h48"/>
+      <path d="M396 116h48"/>
+      <path d="M614 116h54"/>
+      <path d="M822 116h48"/>
+      <path d="M949 160v94"/>
+      <path d="M747 160v94"/>
+      <path d="M531 180v74"/>
+      <path d="M321 160v94"/>
+    </g>
+  </g>
+</svg>
